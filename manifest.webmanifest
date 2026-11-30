@@ -4,7 +4,7 @@
   "lang": "he",
   "dir": "rtl",
   "start_url": "./index.html",
-  "scope": "./",
+  "scope": "/tanach-yomi",
   "display": "standalone",
   "background_color": "#f6f1e6",
   "theme_color": "#1f3a5f",
